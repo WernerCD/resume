@@ -1,0 +1,215 @@
+{
+  "_note": "Source of truth for the resume site. Edit here, then: python tools/build_site.py. Public page: no email, no phone (website-build rule).",
+  "name": "Chris Werner",
+  "headline": ".NET Full-stack Developer | Data Analyst | Integration Specialist",
+  "location": "New Haven, MO",
+  "linkedin": "https://www.linkedin.com/in/WernerCD",
+  "github": "https://github.com/WernerCD",
+  "base": "/",
+  "updated": "2026-12-14",
+  "summary": "Senior .NET Full-stack Developer and Data Analyst with 15+ years of IT experience specializing in C#, .NET, Angular, and SQL Server. Experienced in building scalable applications, RESTful APIs, microservices, and data solutions, including ETL and data warehousing. Strong background in Azure cloud, DevOps, CI/CD, test automation, application security, and AI-assisted development with Claude, across the full software development lifecycle.",
+  "skills": [
+    {
+      "label": "Programming Languages",
+      "items": [
+        "C#",
+        "VB.NET",
+        "SQL",
+        "HTML",
+        "CSS",
+        "Python",
+        "PHP",
+        "JavaScript",
+        "TypeScript"
+      ]
+    },
+    {
+      "label": "Backend",
+      "items": [
+        ".NET (Framework/Core)",
+        "ASP.NET (MVC/Core/Web API)",
+        "ADO.NET",
+        "ABP.IO",
+        "Blazor",
+        "WordPress"
+      ]
+    },
+    {
+      "label": "Frontend",
+      "items": [
+        "Angular",
+        "React.js",
+        "jQuery",
+        "Bootstrap",
+        "WinForms",
+        "WebForms",
+        "Razor Pages",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "label": "Databases",
+      "items": [
+        "SQL Server",
+        "MySQL",
+        "MongoDB",
+        "SQL Server Management Studio (SSMS)",
+        "Entity Framework (Core)"
+      ]
+    },
+    {
+      "label": "DevOps",
+      "items": [
+        "Azure Cloud (VM, Functions, App Service, Event Grid, SQL Database, Active Directory)",
+        "AWS",
+        "CI/CD"
+      ]
+    },
+    {
+      "label": "Tools & Practices",
+      "items": [
+        "OOP",
+        "Git",
+        "SVN",
+        "TFS",
+        "JIRA",
+        "REST/SOAP",
+        "Azure DevOps",
+        "Claude Code",
+        "Agile",
+        "Multi-tenant"
+      ]
+    },
+    {
+      "label": "Data",
+      "items": [
+        "Snowflake",
+        "Microsoft Fabric",
+        "Azure Synapse",
+        "ETL/ELT",
+        "NumPy",
+        "Pandas",
+        "OCR",
+        "Crystal Reports",
+        "SSRS"
+      ]
+    },
+    {
+      "label": "System Architecture",
+      "items": [
+        "SOA (Microservices, Monorepo, Web Services)",
+        "IIS Web Server",
+        "N-Tier",
+        "DDD",
+        "TDD"
+      ]
+    },
+    {
+      "label": "Testing & Security",
+      "items": [
+        "MSTest",
+        "data-driven tests",
+        "Coverity (SAST)",
+        "Invicti (DAST)",
+        "security hardening",
+        "PowerShell"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "org": "Machinify",
+      "location": "Remote",
+      "start": "02/2025",
+      "end": "Present",
+      "title": "Senior .NET Full-stack Developer",
+      "bullets": [
+        "Developed full-stack applications using .NET 8, C#, ASP.NET, Blazor, REST APIs, and SQL Server, supporting 3+ healthcare platforms and streamlining business operations.",
+        "TrueCost: Built a .NET Core application integrating disconnected data sources for patient billing validation and approval, processing 10,000+ billing records monthly and reducing manual review effort by an estimated 30%.",
+        "Grooper & Quarterback: Developed C# OCR modules and .NET Core/Hangfire integration services, automating document processing and scheduled workflows for 5,000+ documents monthly.",
+        "Managed Azure infrastructure, Azure DevOps repositories, and CI/CD pipelines, improving deployment efficiency and reducing manual release effort by an estimated 40%.",
+        "AI-assisted engineering: used Claude and Claude Code for code research, debugging, merge-request review, and documentation, alongside Domain-Driven Design and code reviews.",
+        "Application security: ran Coverity (SAST) and Invicti (DAST) scans, triaged the findings, and shipped hardening fixes for response headers, error handling, and High, Medium, and Low issues.",
+        "Test automation: moved test suites to MSTest 3 and converted Excel-driven tests to inline data-driven tests; upgraded Newtonsoft.Json, jQuery, Quartz, and Oracle libraries.",
+        "Workflow automation: built multi-approve and API auto-approve features, estimated to save about 400 labor hours a year.",
+        "Releases and infrastructure: versioned deployment scripts and release plans from Dev to production; Windows Server 2012 R2 to 2025 upgrade, SQL Server 2014 to 2022 migration, PowerShell diagnostic toolkits."
+      ]
+    },
+    {
+      "org": "M&T Bank",
+      "location": "Wilmington, DE",
+      "start": "10/2017",
+      "end": "02/2025",
+      "title": "Senior .NET Developer & Software Integrator",
+      "bullets": [
+        "Built DocVerify, DocMagic, and DocuSign solutions for automated loan document verification, registration, electronic signing, and secure storage, reducing manual document handling by 30%.",
+        "Developed an OCR platform to scan, index, and digitize physical documents for remote operations, upgrading the Angular frontend from version 8 to 12 and processing 5,000+ documents monthly.",
+        "Developed the Connect document-sharing platform and ETL pipelines, integrating XML, PDF, and Excel data sources to support 10+ banking workflows.",
+        "Supported enterprise reporting and analytics through Tableau and Power BI, while contributing to Agile development, CI/CD improvements, and team collaboration."
+      ]
+    },
+    {
+      "org": "Frontier Scientific",
+      "location": "Newark, DE",
+      "start": "07/2016",
+      "end": "06/2017",
+      "title": "Backend .NET Developer",
+      "bullets": [
+        "Developed and maintained full-stack applications, database systems, and SOAP/REST APIs supporting 15+ pharmaceutical clients, streamlining system integration and business operations.",
+        "Developed and optimized API integrations, reducing data retrieval and processing times by up to 40% through improved service communication and data handling.",
+        "Developed and maintained SSRS reports and custom reporting applications, supporting operational analysis and data-driven decisions across multiple business functions.",
+        "Introduced source control, bug tracking, continuous integration, and Agile development practices, improving development workflows and software delivery efficiency."
+      ]
+    },
+    {
+      "org": "State of Delaware",
+      "location": "Dover, DE",
+      "start": "02/2015",
+      "end": "04/2016",
+      "title": "Systems Engineer & Administrator",
+      "bullets": [
+        "Administered Windows and Linux servers, providing Tier 2 technical support and ensuring reliable integration of third-party applications with State of Delaware systems.",
+        "Implemented and managed enterprise backup and recovery solutions using IBM Tivoli and Veeam, supporting infrastructure availability and disaster recovery.",
+        "Coordinated infrastructure modernization initiatives, including Windows Server upgrades (2000/2003 to 2012 R2), Oracle Linux upgrades (versions 3-7), and SQL Server upgrades to 2014."
+      ]
+    },
+    {
+      "org": "Atlantic General Hospital",
+      "location": "Berlin, MD",
+      "start": "06/2010",
+      "end": "02/2015",
+      "title": "Data Analyst & .NET Developer",
+      "bullets": [
+        "Created and optimized automation scripts for report generation and data migration, reducing manual reporting effort by 30+ hours per month.",
+        "Developed and maintained reports using Crystal Reports, SSRS, and custom in-house automation tools, supporting data-driven decision-making across 4 departments.",
+        "Monitored and processed HL7-formatted messages to facilitate reliable data exchange and integration between hospital information systems."
+      ]
+    }
+  ],
+  "certifications": [
+    "CompTIA A+ (2012), Linux+ (2012), Network+ (2009), Security+ (2015)",
+    "CIW Web Design Specialist and CIW JavaScript Specialist (2014)"
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Software Engineering",
+      "school": "Western Governors University",
+      "year": "Expected 2028"
+    },
+    {
+      "degree": "Bachelor of Science in Software Engineering",
+      "school": "Western Governors University",
+      "year": "Expected 2027"
+    },
+    {
+      "degree": "A.A.S. in Web Design",
+      "school": "Delaware Technical Community College (Owens)",
+      "year": "2012"
+    },
+    {
+      "degree": "A.A.S. in Computer Information Systems",
+      "school": "Delaware Technical Community College (Owens)",
+      "year": "2010"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_note": "Newest first. What a reader notices, no commit hashes.",
+  "entries": [
+    {"date": "2026-12-14", "items": [
+      "First version: the 2027 resume as a web page, with skills, experience, education and certifications.",
+      "Print button: prints the resume, or saves it as a PDF, without the site menus.",
+      "Dark mode, remembered on this device."
+    ]}
+  ]
+}
